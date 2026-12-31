@@ -4,7 +4,7 @@
 
 - 맞춤 구축: 식품, 화학·MSDS, 자동차 부품, 전선·필름·제지, 전자·반도체, 의료기기 등 → [업종별 구축사례](https://github.com/simplysm/mes-wms-cases)
 - 연동: SAP, 더존(Amaranth 10), 이카운트, 자체 ERP와 산업용 PDA, 바코드 스캐너, 라벨 프린터, 전자저울
-- 무료 제품: [심플리즘 표준형 MES](https://mes.simplysm.kr), [표준형 WMS](https://wms.simplysm.kr), [MES Lite](https://mes-lite.simplysm.kr), [WMS Lite](https://wms-lite.simplysm.kr), [품질대장](https://quality-ledger.simplysm.kr), [가구 생산일정표](https://furniture-schedule.simplysm.kr)
+- 무료 제품<br>[표준형 MES](https://mes.simplysm.kr) · [표준형 WMS](https://wms.simplysm.kr)<br>[MES Lite](https://mes-lite.simplysm.kr) · [WMS Lite](https://wms-lite.simplysm.kr)<br>[품질대장](https://quality-ledger.simplysm.kr) · [가구 생산일정표](https://furniture-schedule.simplysm.kr)
 - 개발 도구: [Simplysm Notes](https://github.com/simplysm/simplysm-notes), [VS Code 확장](https://github.com/simplysm/simplysm-vscode)
 
 홈페이지 [simplysm.kr](https://simplysm.kr) · 문의 [sales@simplysm.co.kr](mailto:sales@simplysm.co.kr) · 0507-1331-9956
