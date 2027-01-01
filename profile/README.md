@@ -7,4 +7,4 @@
 - 무료 제품<br>[표준형 MES](https://mes.simplysm.kr) · [표준형 WMS](https://wms.simplysm.kr)<br>[MES Lite](https://mes-lite.simplysm.kr) · [WMS Lite](https://wms-lite.simplysm.kr)<br>[품질대장](https://quality-ledger.simplysm.kr) · [가구 생산일정표](https://furniture-schedule.simplysm.kr)
 - 개발 도구: [Simplysm Notes](https://github.com/simplysm/simplysm-notes), [VS Code 확장](https://github.com/simplysm/simplysm-vscode)
 
-홈페이지 [simplysm.kr](https://simplysm.kr) · 문의 [sales@simplysm.co.kr](mailto:sales@simplysm.co.kr) · 0507-1331-9956
+홈페이지 [simplysm.kr](https://simplysm.kr) · 문의 [sales@simplysm.co.kr](mailto:sales@simplysm.co.kr) · 070-5275-5222
